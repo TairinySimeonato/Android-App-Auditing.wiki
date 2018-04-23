@@ -9,6 +9,7 @@ Welcome to the Android-App-Auditing wiki!
 # dynamic analysis
 * setup burp proxy - use proxydroid android app
 * setup drozer (ignore for now)
+* frida (ignore for now)
 * gdb == debugger (ignore for now)
 * adb (ignore for now)
 

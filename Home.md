@@ -14,6 +14,7 @@ Welcome to the Android-App-Auditing wiki!
 * setup burp proxy - use proxydroid android app
   * computer and phone need to be in the same network
   * Check computer Ip address `if config` - wlo1 inet addr
+  * On Proxydroid Host, add the computer ip address
 * setup drozer (ignore for now)
 * frida (ignore for now)
 * gdb == debugger (ignore for now)

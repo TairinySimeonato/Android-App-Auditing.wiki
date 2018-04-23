@@ -3,6 +3,7 @@ Welcome to the Android-App-Auditing wiki!
 # steps
 * install app
 * download app from phone onto computer (adb)
+  * where is application ? 
   * ???
 
 

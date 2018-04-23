@@ -9,6 +9,9 @@ Welcome to the Android-App-Auditing wiki!
 # dynamic analysis
 * setup burp proxy
 * setup drozer
+* gdb == debugger (ignore for now)
+* adb (ignore for now)
 
 # static analysis
-* 
+* disassemble app - get smali assembly with apktool
+* decompile app - get java with jadx

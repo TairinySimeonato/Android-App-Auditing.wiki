@@ -15,6 +15,9 @@ Welcome to the Android-App-Auditing wiki!
   * computer and phone need to be in the same network
   * Check computer Ip address `if config` - wlo1 inet addr
   * On Proxydroid Host, add the computer ip address
+  * Enable invisible proxy on burp suite
+  * HTTPS troubleshooting is the next step (if applicable)
+
 * setup drozer (ignore for now)
 * frida (ignore for now)
 * gdb == debugger (ignore for now)

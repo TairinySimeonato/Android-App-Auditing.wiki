@@ -1,6 +1,6 @@
 Welcome to the Android-App-Auditing wiki!
 
-# steps
+# Get App
 * install app
 * download app from phone onto computer (adb)
   * `pm list packages -f | grep <application name> # find application `

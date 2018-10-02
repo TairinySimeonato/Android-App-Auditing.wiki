@@ -7,7 +7,7 @@ Welcome to the Android-App-Auditing wiki!
 # Get App
 * install app
 * download app from phone onto computer (adb)
-  * `pm list packages -f | grep <application name> # find application `
+  * `pm list packages -f -3 | grep <application name> # find application `
   * File Path: `/data/app/com.smartsheet.android-2/base.apk`
 
   * Download onto the computer: `adb pull /data/app/com.smartsheet.android-2/base.apk`

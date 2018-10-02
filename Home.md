@@ -2,7 +2,7 @@ Welcome to the Android-App-Auditing wiki!
 
 # Initial setup
 * enable developer mode + USB debugging on android device
-* get adb
+* get adb (https://developer.android.com/studio/command-line/adb)
 
 # Get App
 * install app

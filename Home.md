@@ -1,5 +1,9 @@
 Welcome to the Android-App-Auditing wiki!
 
+# Initial setup
+* enable developer mode + USB debugging on android device
+* get adb
+
 # Get App
 * install app
 * download app from phone onto computer (adb)

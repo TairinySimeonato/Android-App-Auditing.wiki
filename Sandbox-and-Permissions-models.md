@@ -13,6 +13,7 @@
 * This model is enforced by Android runtime. 
 * This model is exposed to users when they install apps.
 * This model limits the abilities of android apps.
+* The permissions are extracted from the manifest file at install time by PackageManager and stored in ``/data/system/packages.xml``
 * Divided in : API permissions, file system permissions, and IPC permissions. 
 
     ### 2.1 API Permissions

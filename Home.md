@@ -30,3 +30,5 @@ Welcome to the Android-App-Auditing wiki!
 # static analysis
 * disassemble app - get smali assembly with apktool
 * decompile app - get java with jadx
+
+- https://www.youtube.com/watch?v=2uwhrfXCl4I

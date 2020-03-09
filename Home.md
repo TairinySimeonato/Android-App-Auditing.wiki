@@ -1,6 +1,7 @@
 Welcome to the Android-App-Auditing wiki!
 
 # Initial setup
+
 * enable developer mode + USB debugging on android device
 * get adb (https://developer.android.com/studio/command-line/adb)
 
@@ -30,5 +31,8 @@ Welcome to the Android-App-Auditing wiki!
 # static analysis
 * disassemble app - get smali assembly with apktool
 * decompile app - get java with jadx
+
+
+#Android Sandbox and General Permissions()
 
 - https://www.youtube.com/watch?v=2uwhrfXCl4I

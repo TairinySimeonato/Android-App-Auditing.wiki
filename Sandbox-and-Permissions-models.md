@@ -14,6 +14,9 @@
 * This model is exposed to users when they install apps.
 * This model limits the abilities of android apps.
 * The permissions are extracted from the manifest file at install time by PackageManager and stored in ``/data/system/packages.xml``
+* The permission rights defined in the package are enforced in one of two ways:
+       * the check is performed at the time a given method invocation and is enforced runtime OR
+       * check is enforced at a lower level within the OS by a library or the kernel itself.
 * Divided in : API permissions, file system permissions, and IPC permissions. 
 
     ### 2.1 API Permissions

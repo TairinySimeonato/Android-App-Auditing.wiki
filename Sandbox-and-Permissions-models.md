@@ -20,10 +20,10 @@
 * Divided in : API permissions, file system permissions, and IPC permissions. 
 
     ### 2.1 API Permissions
-      API permissions include those that are used for controlling access tp high-level functionality within the Android framework, and in some cases, 3rd party frameworks. 
+   API permissions include those that are used for controlling access tp high-level functionality within the Android framework, and in some cases, 3rd party frameworks. 
 
     ### 2.2 File system Permissions
-      Android's application sandbox is heavily supported by Unix file system permissions. 
+   Android's application sandbox is heavily supported by Unix file system permissions. 
 
     ### 2.3 IPC Permissions
-      IPC permissions are those that relate directly to communication between app components, though there are some overlap with API permissions. This permission set applies to the major Android apps components that are built upon Android's Binder IPC mechanism. 
+   IPC permissions are those that relate directly to communication between app components, though there are some overlap with API permissions. This permission set applies to the major Android apps components that are built upon Android's Binder IPC mechanism. 

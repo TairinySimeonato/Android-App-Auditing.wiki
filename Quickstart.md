@@ -37,7 +37,7 @@
 # Burp Suite + CA certificate setup
 
 ### Proxy setup
-   * Android Emulator
+    * Android Emulator
 * For the Android emulator, proxy settings are located on the settings section on the "Extended controls" screen. 
 * These can be set to localhost and the port Burp is listening on.
  

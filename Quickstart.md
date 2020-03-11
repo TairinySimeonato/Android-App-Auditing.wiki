@@ -37,13 +37,67 @@
 # Burp Suite + CA certificate setup
 
 ### Proxy setup
- #### hh
+#### Android Emulator
 * For the Android emulator, proxy settings are located on the settings section on the "Extended controls" screen. 
 * These can be set to localhost and the port Burp is listening on.
  
+### Physical Devices
+* On phones or other physical devices, proxy are under WiFi settings.
+* Long press the network you're connected to, click 'Modify network', then the proxy settings will open
+* Make sure the proxy listener in Burp is set to either listen on all interfaces or on the local network interface, not just localhost, otherwise the device won't connect to the proxy at all. 
+* After that, point the devices proxy settings that your proxy computer's internal IP and port Burp is listening on
+* Next step is to install the CA cert.
+
+### Installing CA cert
+* On the device, go to http://burp and install the certificate so the device can trust Burp for SSL connections
+* Then go: Android Settings > Security & location > Encryption & credentials > Install from SD card. 
+* All done! You should have HTTP(S) running through Burp.
+* However, there are some caveats. Some applications may make direct Network requests which bypass the proxy and some applications use certificate pinning, where the application validates the server certificate is a known certificate or belongs to a known organization. 
+* **TODO - how to bypass certificate pinning**
+* We can bypass direct network requests using the VPN functionality in android and connecting your computer and proxy that way.
+
+# Rooting
+* Process to get super-user access, meaning you'll be able to do everything you want in the device (kind of)
+* For example, you can look or tamper any file, modify configurations that are hidden from regular users, and install Frida at system level
+* **NEVER ROOT A DEVICE WITH YOUR PERSONAL INFORMATION!!!**
+* rooting Google devices, they are easier to root.
+* Google "<device model> root instructions"
+
+### Rooting Nexus 5
+1) enable USB debugging (Settings> Developer options> check USB debugging)
+ 
+o make this procedure work correctly, on a Linux/Ubuntu system, you need to type the following commands in terminal, while your device is on, with developer mode activated, and connected to USB:
+
+sudo apt-get install android-tools-adb
+sudo apt-get install android-tools-fastboot
+
+sudo adb devices
+
+sudo adb reboot bootloader
+sudo fastboot oem unlock
+sudo fastboot boot CF-Auto-Root-hammerhead-hammerhead-nexus5.img
+
+The first part, it installs the software you need.
+Second part, checks to see if you can see your device connected to the comp.
+Third part, it unlocks and roots. Make sure you download the zip file mentioned in this article first, unzip it and "cd" into the "image" directory before launching this step.
+
+There are a few things you need before we get started: an unlocked bootloader, USB Debugging enabled and ADB Tools installed on your computer. Please note that unlocking the bootloader will wipe your device, so please back up your data first.
+
+https://www.youtube.com/watch?v=1M-yhQIho48
 
 
-
-
-
-
+1) bootloader unlocked
+2) tap about phone 7 times
+3) that enables developer options
+4) enable debugging mode
+5) power off
+7) connect your phone with a cable in to the computer
+8) download supersuser in the computer (LINK HERE)
+9) download TWRP in the computer (img and zip) (LINK)
+10) download Google USB driver
+11) download  ADB and fastboot (link) 
+12) OIn the twrp folder, change the name twrohammerhead to twrpnexus
+12) copy twrpnexus file into ADB and fastboot folder (unzipped)
+13) press volume down + power button on phone together at same time and hold to enable fast boot mode
+14) once you're in fastboot mode, isert usb cable
+ 

@@ -68,6 +68,7 @@
  
 o make this procedure work correctly, on a Linux/Ubuntu system, you need to type the following commands in terminal, while your device is on, with developer mode activated, and connected to USB:
 
+``
 sudo apt-get install android-tools-adb
 sudo apt-get install android-tools-fastboot
 
@@ -76,7 +77,7 @@ sudo adb devices
 sudo adb reboot bootloader
 sudo fastboot oem unlock
 sudo fastboot boot CF-Auto-Root-hammerhead-hammerhead-nexus5.img
-
+``
 The first part, it installs the software you need.
 Second part, checks to see if you can see your device connected to the comp.
 Third part, it unlocks and roots. Make sure you download the zip file mentioned in this article first, unzip it and "cd" into the "image" directory before launching this step.
@@ -85,19 +86,19 @@ There are a few things you need before we get started: an unlocked bootloader, U
 
 https://www.youtube.com/watch?v=1M-yhQIho48
 
+ # Decompilation
+* Converting the apk into a format readable by a Java decompiler, run ``dex2jar -f path/to/app.apk``
+* You just created a Java JAR file
+* Open this resulting jar file in JD-GUI and you'll see the Java code.
+* JD-GUI has a very limited interface.
+* Once you load the Jar file,, use the Save all sources option in the file menu to save all the decompiled .java files to disk, so you can open the entire thing in the editor f=of your choosing.
+* In many cases, you can turn the entire thing into a new android studio project.
 
-1) bootloader unlocked
-2) tap about phone 7 times
-3) that enables developer options
-4) enable debugging mode
-5) power off
-7) connect your phone with a cable in to the computer
-8) download supersuser in the computer (LINK HERE)
-9) download TWRP in the computer (img and zip) (LINK)
-10) download Google USB driver
-11) download  ADB and fastboot (link) 
-12) OIn the twrp folder, change the name twrohammerhead to twrpnexus
-12) copy twrpnexus file into ADB and fastboot folder (unzipped)
-13) press volume down + power button on phone together at same time and hold to enable fast boot mode
-14) once you're in fastboot mode, isert usb cable
- 
+# Testing tips
+* ``adb logcat`` - will display the running log of everything occurring in the device, often allowing you to see debug messages in flight.
+* Disable certificate pinning - https://blog.it-securityguard.com/the-stony-path-of-android-%F0%9F%A4%96-bug-bounty-bypassing-certificate-pinning/
+* Intent Filter Check - Android's intent filters allow for an app to handle URL patterns or protocols schemas. These can lead to vulnerabilities where a website can open malicious payloads in the target application. (https://hackerone.com/reports/283063)
+
+https://www.youtube.com/watch?v=y0O3sCX9ftM
+
+

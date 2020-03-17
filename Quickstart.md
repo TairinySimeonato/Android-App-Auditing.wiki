@@ -1,3 +1,22 @@
+# Introduction
+* A security audit of a mobile app should include an audit of the API as well
+* Both iOS and Android were designed with a reduced attack surface
+* Permission model: each app can define which API they want to access. The manifest.xml file tells you what are the permissions needed for an app
+* Android apps usually are written in Java, so no need to worry about memory corruption vulnerabilities
+* Some apps might have some native code (C/C++), which might have memory corruption vulns
+
+
+
+# Intents
+* Entry points to your app that can be called externally
+* Intents may allow for data to be passed around
+
+
+ 
+
+
+
+
 # APK Container
 * Android apps come in the APK format, which is really a ZIP file. In this file, there is a signature, the app code and all the resources used. This can be unzipped with any standard archive tool, if you rename to .zip. The **apktool** will aromatically unpack this more deeply.
 

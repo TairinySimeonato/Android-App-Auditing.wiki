@@ -31,7 +31,7 @@ Welcome to the Android-App-Auditing wiki!
 # static analysis
 * disassemble app - get smali assembly with apktool
 * decompile app - get java with jadx 
-\\\ jadx -d out $(pwd)/<filename>.dex
+`jadx -d out $(pwd)/<filename>.dex`
 
 
 #Android Sandbox and General Permissions()

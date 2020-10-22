@@ -31,10 +31,10 @@ Welcome to the Android-App-Auditing wiki!
 # static analysis
 * disassemble app - get smali assembly with apktool
 * decompile app - get java with jadx
-  * jadx will create two folders: sources and resources
-  * to decompile more than one dex file, use: `for i in *.dex; do jadx -d `pwd` $(pwd)/$i; done`
- 
-`jadx -d out $(pwd)/<filename>.dex`
+      * jadx will create two folders: sources and resources
+      * to decompile more than one dex file, use: 
+    `for i in *.dex; do jadx -d `pwd` $(pwd)/$i; done`
+
 
 
 #Android Sandbox and General Permissions()

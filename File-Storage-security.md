@@ -10,3 +10,8 @@
 # Code review
 * look at file creation
 * look at folder creation
+
+# credentials
+* should be stored in keystore API? - research 
+* system should handle credentials
+* TPM - trusted plataform - secure chip, the chip is used to generate and store secrets

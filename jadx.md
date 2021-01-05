@@ -1,4 +1,4 @@
 # decompiling
 ```
-jadx -d [out_directory] [file.apk]
+jadx -d [output_directory] [apk/dex file]
 ```

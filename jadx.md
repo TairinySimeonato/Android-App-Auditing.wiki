@@ -2,4 +2,4 @@
 ```
 jadx -d [output_directory] [apk/dex file]
 ```
-* use `-j [threads]` to speed this up. Default threads is 2.
+* use `-j [thread-count]` to speed this up. Default threads is 2.

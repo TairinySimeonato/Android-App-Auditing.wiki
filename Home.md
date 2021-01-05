@@ -34,7 +34,12 @@ Welcome to the Android-App-Auditing wiki!
     * jadx will create two folders: sources and resources
     * to decompile more than one dex file, use: 
     `for i in *.dex; do jadx -d `pwd` $(pwd)/$i; done`
-
+* Review
+  * Manifest
+  * services
+  * broadcast receivers
+  * activities
+  * content providers
 
 
 #Android Sandbox and General Permissions()
